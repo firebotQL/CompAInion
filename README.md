@@ -1,3 +1,5 @@
+
+
 <div align="center">
   <img src="./chrome-extension/core/images/icon48.png" alt="Icon Image">
   <h1>CompAInion: Your ChatGPT Sidebar Assistant</h1>
@@ -80,7 +82,7 @@ Please replace 'YOUR_PROJECT_NAME' with the name you have entered or that was au
 
 ## Installing and Using the Chrome Extension
 
-This process involves two key steps:
+This process involves three key steps:
 
 1. **Preparing Your Project**
 2. **Installing the Extension in Chrome**
